@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "1.3",
+          "buildVersion": "13",
+          "date": "2026-11-28",
+          "localizedDescription": "v13: Übersichtliche Navigation (Heute, Prüfen, Tagebuch, Verlauf, Mehr), zentrale Einstellungen, Einführung beim ersten Start.",
+          "downloadURL": "https://raw.githubusercontent.com/valentinquerbach-ux/histaminkompass-altstore/main/apps/HistaminKompass-v13.ipa",
+          "size": 677753,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.2",
           "buildVersion": "12",
           "date": "2026-11-28",
