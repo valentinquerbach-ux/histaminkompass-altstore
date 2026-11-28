@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "1.8",
+          "buildVersion": "18",
+          "date": "2026-11-28",
+          "localizedDescription": "v18: Favoriten und zuletzt geprüft, Einkaufsmodus mit mehreren Barcodes, Prüfknopf im Widget, Siri „Histamin prüfen“.",
+          "downloadURL": "https://raw.githubusercontent.com/valentinquerbach-ux/histaminkompass-altstore/main/apps/HistaminKompass-v18.ipa",
+          "size": 724252,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.7",
           "buildVersion": "17",
           "date": "2026-11-28",
