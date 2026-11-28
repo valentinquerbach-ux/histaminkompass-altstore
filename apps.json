@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "1.6",
+          "buildVersion": "16",
+          "date": "2026-11-28",
+          "localizedDescription": "v16: „Essen prüfen“ im Mittelpunkt mit Begründung und Änderungsvorschlägen, ruhigere Optik.",
+          "downloadURL": "https://raw.githubusercontent.com/valentinquerbach-ux/histaminkompass-altstore/main/apps/HistaminKompass-v16.ipa",
+          "size": 680817,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.5",
           "buildVersion": "15",
           "date": "2026-11-28",
