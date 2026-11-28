@@ -1,0 +1,43 @@
+{
+  "name": "HistaminKompass",
+  "identifier": "de.valentin.histaminkompass.source",
+  "subtitle": "Private Quelle für den HistaminKompass",
+  "description": "Neue Versionen des HistaminKompass erscheinen hier automatisch unter Updates.",
+  "iconURL": "https://raw.githubusercontent.com/valentinquerbach-ux/histaminkompass-altstore/main/icon.png",
+  "tintColor": "#2E7D5B",
+  "apps": [
+    {
+      "name": "HistaminKompass",
+      "bundleIdentifier": "de.valentin.histaminkompass",
+      "developerName": "Valentin",
+      "subtitle": "Histamin-Ampel, Tagebuch und Scanner",
+      "localizedDescription": "Ampel für Lebensmittel und Gerichte, Essenserkennung offline, Tagebuch mit persönlicher Ampel, Zutaten- und Barcode-Scanner, Widget und Apple Health. Alle Tagebuchdaten bleiben auf dem iPhone.",
+      "iconURL": "https://raw.githubusercontent.com/valentinquerbach-ux/histaminkompass-altstore/main/icon.png",
+      "tintColor": "#2E7D5B",
+      "category": "lifestyle",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-11-28",
+          "localizedDescription": "v10: Gesamtprüfung, Widget und Apple Health.",
+          "downloadURL": "https://raw.githubusercontent.com/valentinquerbach-ux/histaminkompass-altstore/main/apps/HistaminKompass-v10.ipa",
+          "size": 668255,
+          "minOSVersion": "16.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [
+          "com.apple.developer.healthkit",
+          "com.apple.developer.healthkit.access"
+        ],
+        "privacy": {
+          "NSCameraUsageDescription": "Die Kamera wird verwendet, um Zutatenlisten und Barcodes zu lesen. Bilder werden nicht gespeichert.",
+          "NSHealthShareUsageDescription": "Der Histamin-Kompass liest keine Gesundheitsdaten. Er schreibt nur deine Tagebuch-Einträge nach Apple Health.",
+          "NSHealthUpdateUsageDescription": "Der Histamin-Kompass trägt deine Beschwerden und deine Tagesstimmung aus dem Tagebuch in Apple Health ein, damit du sie dort zusammen mit Schlaf, Puls und Zyklus siehst."
+        }
+      }
+    }
+  ],
+  "news": []
+}
