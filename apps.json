@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "1.2",
+          "buildVersion": "12",
+          "date": "2026-11-28",
+          "localizedDescription": "v12: Uhrzeiten im Tagebuch, Histamin-Fass, optionale Erinnerung an Mittel.",
+          "downloadURL": "https://raw.githubusercontent.com/valentinquerbach-ux/histaminkompass-altstore/main/apps/HistaminKompass-v12.ipa",
+          "size": 673828,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.1",
           "buildVersion": "11",
           "date": "2026-11-28",
