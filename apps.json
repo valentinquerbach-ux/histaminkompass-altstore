@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "1.1",
+          "buildVersion": "11",
+          "date": "2026-11-28",
+          "localizedDescription": "v11: Neuer Tab „Prüfen“ statt „Auswärts“.",
+          "downloadURL": "https://raw.githubusercontent.com/valentinquerbach-ux/histaminkompass-altstore/main/apps/HistaminKompass-v11.ipa",
+          "size": 668231,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.0",
           "buildVersion": "1",
           "date": "2026-11-28",
