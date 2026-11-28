@@ -17,6 +17,15 @@
       "category": "lifestyle",
       "versions": [
         {
+          "version": "1.4",
+          "buildVersion": "14",
+          "date": "2026-11-28",
+          "localizedDescription": "v14: Einstellungen zusätzlich unter „Mehr“ und auf „Heute“, Zahnrad auf allen Hauptseiten.",
+          "downloadURL": "https://raw.githubusercontent.com/valentinquerbach-ux/histaminkompass-altstore/main/apps/HistaminKompass-v14.ipa",
+          "size": 677804,
+          "minOSVersion": "16.0"
+        },
+        {
           "version": "1.3",
           "buildVersion": "13",
           "date": "2026-11-28",
